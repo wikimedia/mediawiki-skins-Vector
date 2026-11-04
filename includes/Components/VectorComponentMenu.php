@@ -16,8 +16,8 @@ class VectorComponentMenu implements VectorComponent, Countable {
 	 */
 	public function __construct(
 		private array $data,
-		private array $menuItemStyles = [],
-		private array $menuItemStyleOverrides = []
+		array $menuItemStyles = [],
+		array $menuItemStyleOverrides = []
 	) {
 		$this->data += [
 			'class' => '',

@@ -5,7 +5,6 @@ use MediaWiki\Language\MessageLocalizer;
 use MediaWiki\Skin\Skin;
 use MediaWiki\Skins\Vector\Constants;
 use MediaWiki\Skins\Vector\FeatureManagement\FeatureManager;
-use MediaWiki\User\UserIdentity;
 
 /**
  * VectorComponentMainMenu component
@@ -22,8 +21,7 @@ class VectorComponentMainMenu implements VectorComponent {
 		private readonly array $sidebarData,
 		private readonly array $languageData,
 		private readonly MessageLocalizer $localizer,
-		private readonly UserIdentity $user,
-		private readonly FeatureManager $featureManager,
+		FeatureManager $featureManager,
 		Skin $skin,
 	) {
 		$this->isPinned = $featureManager->isFeatureEnabled( Constants::FEATURE_MAIN_MENU_PINNED );

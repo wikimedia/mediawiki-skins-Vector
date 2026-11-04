@@ -28,7 +28,6 @@ use MediaWiki\Skins\Vector\Components\VectorComponent;
 use MediaWiki\Skins\Vector\Components\VectorComponentMainMenu;
 use MediaWiki\Skins\Vector\Constants;
 use MediaWiki\Skins\Vector\FeatureManagement\FeatureManager;
-use MediaWiki\User\UserIdentity;
 use MediaWikiUnitTestCase;
 
 /**
@@ -49,7 +48,6 @@ class VectorComponentMainMenuTest extends MediaWikiUnitTestCase {
 
 		// Mock the MessageLocalizer, UserIdentity, FeatureManager, and Skin classes
 		$localizerMock = $this->createMock( MessageLocalizer::class );
-		$userMock = $this->createMock( UserIdentity::class );
 		$featureManagerMock = $this->createMock( FeatureManager::class );
 		$skinMock = $this->createMock( Skin::class );
 
@@ -58,7 +56,6 @@ class VectorComponentMainMenuTest extends MediaWikiUnitTestCase {
 			$sidebarData,
 			$languageData,
 			$localizerMock,
-			$userMock,
 			$featureManagerMock,
 			$skinMock
 		);
@@ -125,7 +122,6 @@ class VectorComponentMainMenuTest extends MediaWikiUnitTestCase {
 	) {
 		// Mock the MessageLocalizer, UserIdentity, FeatureManager, and Skin classes
 		$localizerMock = $this->createMock( MessageLocalizer::class );
-		$userMock = $this->createMock( UserIdentity::class );
 		$featureManagerMock = $this->createMock( FeatureManager::class );
 
 		$localizerMock->method( 'msg' )->willReturnCallback( function ( $key ) {
@@ -156,7 +152,6 @@ class VectorComponentMainMenuTest extends MediaWikiUnitTestCase {
 			$sidebarData,
 			$languageData,
 			$localizerMock,
-			$userMock,
 			$featureManagerMock,
 			$skinMock
 		);

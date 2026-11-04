@@ -390,7 +390,6 @@ class SkinVector22 extends SkinMustache {
 				$sidebar,
 				$portlets['data-languages'] ?? [],
 				$localizer,
-				$user,
 				$featureManager,
 				$this,
 			),
