@@ -69,6 +69,12 @@
 		font-size: @font-size-small;
 	}
 
+	// Give text links (not icon buttons) more horizontal space, so that two text
+	// links next to each other are as far apart as the tabs.
+	.mw-list-item > a:not( .cdx-button ) {
+		padding: 0 @spacing-25;
+	}
+
 	.after-portlet-user-page,
 	.vector-menu-item--collapsible {
 		@media ( max-width: @max-width-breakpoint-mobile ) {
