@@ -49,6 +49,65 @@ describe( 'clientPreferences', () => {
 		} );
 	} );
 
+	describe( 'font size help link', () => {
+		const fontSizeConfig = {
+			'vector-feature-custom-font-size': {
+				options: [ '0', '1', '2' ],
+				linkLabelMessage: 'vector-feature-custom-font-size-link-label',
+				linkLabelUrl: 'vector-feature-custom-font-size-link-url',
+				linkInExclusionNotice: true,
+				preferenceKey: 'vector-font-size'
+			}
+		};
+		const urlKey = 'vector-feature-custom-font-size-link-url';
+		const originalMsg = mw.msg;
+		const mockUrl = ( url ) => {
+			mw.msg = jest.fn( ( key ) => key === urlKey ? url : `msg:${ key }` );
+			mw.message = jest.fn( ( key ) => ( {
+				text: () => key === urlKey ? url : `msg:${ key }`,
+				plain: () => key === urlKey ? url : `msg:${ key }`,
+				parse: () => `msg:${ key }`,
+				exists: () => true
+			} ) );
+		};
+		afterEach( () => {
+			mw.msg = originalMsg;
+		} );
+
+		test( 'is shown at the end of the exclusion notice when the wiki sets a URL', () => {
+			document.documentElement.setAttribute( 'class',
+				'vector-feature-custom-font-size-clientpref-0 vector-feature-custom-font-size-clientpref--excluded' );
+			mockUrl( 'https://example.org/wiki/Help:Text_size' );
+			return clientPreferences.render( '#cp', fontSizeConfig ).then( () => {
+				const link = cp.querySelector( 'li .skin-client-pref-exclusion-notice a' );
+				expect( link ).not.toBeNull();
+				expect( link.getAttribute( 'href' ) ).toBe( 'https://example.org/wiki/Help:Text_size' );
+				expect( link.textContent ).toBe( 'msg:vector-feature-custom-font-size-link-label' );
+				expect( cp.querySelectorAll( 'a' ) ).toHaveLength( 1 );
+			} );
+		} );
+
+		test( 'is not shown on pages where the text size can be changed', () => {
+			document.documentElement.setAttribute( 'class', 'vector-feature-custom-font-size-clientpref-1' );
+			mockUrl( 'https://example.org/wiki/Help:Text_size' );
+			return clientPreferences.render( '#cp', fontSizeConfig ).then( () => {
+				expect( cp.querySelector( '#vector-feature-custom-font-size-beta-notice' ) ).toBeNull();
+				expect( cp.querySelectorAll( 'a' ) ).toHaveLength( 0 );
+			} );
+		} );
+
+		test( 'is not shown while the URL message is disabled', () => {
+			document.documentElement.setAttribute( 'class',
+				'vector-feature-custom-font-size-clientpref-0 vector-feature-custom-font-size-clientpref--excluded' );
+			mockUrl( '-' );
+			return clientPreferences.render( '#cp', fontSizeConfig ).then( () => {
+				expect( cp.querySelector( 'li .skin-client-pref-exclusion-notice a' ) ).toBeNull();
+				expect( cp.querySelector( 'li .skin-client-pref-exclusion-notice' ).textContent )
+					.toBe( 'msg:vector-feature-custom-font-size-exclusion-notice' );
+			} );
+		} );
+	} );
+
 	test( 'doesnt render exclusion notice if the msg key doesnt exist', () => {
 		mw.message = jest.fn( ( key ) => ( {
 			text: () => `msg:${ key }`,

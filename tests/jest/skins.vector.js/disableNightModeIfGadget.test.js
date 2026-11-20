@@ -138,33 +138,46 @@ describe( 'alterExclusionMessage', () => {
 		jest.restoreAllMocks();
 	} );
 
-	it( 'should remove the existing text from the notice', () => {
+	/**
+	 * @param {string} id
+	 * @return {{div: HTMLElement, menuNotice: HTMLElement, rowNotice: HTMLElement}}
+	 */
+	function makeMenu( id ) {
 		const div = document.createElement( 'div' );
-		const p = document.createElement( 'p' );
+		div.id = id;
+		const li = document.createElement( 'li' );
+		li.className = 'mw-list-item';
+		const rowNotice = document.createElement( 'p' );
+		rowNotice.className = 'skin-client-pref-exclusion-notice';
+		rowNotice.textContent = 'test';
+		li.appendChild( rowNotice );
+		// The notice for the whole menu section comes first and is hidden by default.
+		const menuNotice = document.createElement( 'p' );
+		menuNotice.className = 'skin-client-pref-exclusion-notice';
+		menuNotice.textContent = 'menu';
+		div.append( menuNotice, li );
 		document.documentElement.appendChild( div );
-		div.appendChild( p );
+		return { div, menuNotice, rowNotice };
+	}
 
-		div.id = 'skin-client-prefs-skin-theme';
-		p.className = 'exclusion-notice';
-		p.textContent = 'test';
+	afterEach( () => {
+		document.querySelectorAll( '[id^="skin-client-prefs-"]' ).forEach( ( el ) => el.remove() );
+	} );
+
+	it( 'should remove the existing text from the notice', () => {
+		const { menuNotice, rowNotice } = makeMenu( 'skin-client-prefs-skin-theme' );
 
 		alterExclusionMessage();
 
-		expect( p.textContent ).toBe( '' );
+		expect( rowNotice.textContent ).toBe( '' );
+		expect( menuNotice.textContent ).toBe( 'menu' );
 	} );
 
 	it( 'should not target other client prefs', () => {
-		const div = document.createElement( 'div' );
-		const p = document.createElement( 'p' );
-		document.documentElement.appendChild( div );
-		div.appendChild( p );
-
-		div.id = 'skin-client-prefs-vector-feature-custom-font-size';
-		p.className = 'exclusion-notice';
-		p.textContent = 'test';
+		const { rowNotice } = makeMenu( 'skin-client-prefs-vector-feature-custom-font-size' );
 
 		alterExclusionMessage();
 
-		expect( p.textContent ).toBe( 'test' );
+		expect( rowNotice.textContent ).toBe( 'test' );
 	} );
 } );

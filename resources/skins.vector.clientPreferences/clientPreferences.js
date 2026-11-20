@@ -8,6 +8,9 @@
  *  logged in users.
  * @property {string} [linkLabelUrl] URL for link label.
  * @property {string} [linkLabelTooltip] tooltip for link label.
+ * @property {boolean} [linkInExclusionNotice] whether the link is shown at the end of the
+ *  exclusion notice, so only on pages where the feature is not available, instead of below
+ *  the options.
  * @property {string} [linkLabelUrlParameter] message key for URL parameter (which itself takes
  * a URL to the current page)
  * @property {string} [type] defaults to radio. Supported: radio, switch
@@ -151,13 +154,22 @@ function makeLabelElement( featureName, value ) {
  * CSS if a specific exclusion class exists.
  *
  * @param {string} featureName
+ * @param {ClientPreference} feature
+ * @param {boolean} [withLink=true] Whether to add the feature's link, if it has one
  * @return {HTMLElement}
  */
-function makeExclusionNotice( featureName ) {
+function makeExclusionNotice( featureName, feature, withLink = true ) {
 	const p = document.createElement( 'p' );
 	const noticeMessage = mw.message( `${ featureName }-exclusion-notice` );
-	p.classList.add( 'exclusion-notice', `${ featureName }-exclusion-notice` );
+	p.classList.add( 'skin-client-pref-exclusion-notice', `${ featureName }-exclusion-notice` );
 	p.textContent = noticeMessage.text();
+	if ( withLink && feature.linkInExclusionNotice ) {
+		const linkContainer = document.createElement( 'span' );
+		makeLink( linkContainer, feature );
+		if ( linkContainer.firstChild ) {
+			p.append( ' ', linkContainer );
+		}
+	}
 	return p;
 }
 
@@ -228,7 +240,13 @@ function makeLink( linkContainer, feature ) {
 	const urlParamMsgKey = feature.linkLabelUrlParameter;
 	// per requirements: only logged in users can report errors (T372754)
 	const isDisplayed = feature.linkLabelLoggedInOnly ? !mw.user.isAnon() : true;
-	if ( !labelKey || !urlKey || !mw.msg( urlKey ) || !isDisplayed ) {
+	if ( !labelKey || !urlKey || !isDisplayed ) {
+		return;
+	}
+	// A missing or disabled ("-") URL message turns the link off.
+	// eslint-disable-next-line mediawiki/msg-doc
+	const urlMsg = mw.message( urlKey );
+	if ( !urlMsg.exists() || urlMsg.plain() === '-' ) {
 		return;
 	}
 	let urlParam = '';
@@ -362,7 +380,7 @@ function makeControl( featureName, config, userPreferences ) {
 	row.appendChild( form );
 
 	if ( isExcluded ) {
-		const exclusionNotice = makeExclusionNotice( featureName );
+		const exclusionNotice = makeExclusionNotice( featureName, pref );
 		row.appendChild( exclusionNotice );
 	}
 	return row;
@@ -412,11 +430,9 @@ function makeClientPreference( parent, featureName, config, userPreferences ) {
 		const exclusionNoticeMsg = mw.message( `${ featureName }-exclusion-notice` );
 		if ( exclusionNoticeMsg.exists() ) {
 			const content = portlet.querySelector( '.vector-menu-content' );
-			const notice = document.createElement( 'span' );
-			notice.classList.add( 'skin-client-pref-exclusion-notice' );
-			notice.textContent = exclusionNoticeMsg.text();
 			if ( content ) {
-				content.appendChild( notice );
+				// The link is only added to the notice inside the option's row.
+				content.appendChild( makeExclusionNotice( featureName, feature, false ) );
 			}
 		}
 
@@ -432,7 +448,11 @@ function makeClientPreference( parent, featureName, config, userPreferences ) {
 				}
 			}
 
-			if ( config[ featureName ].linkLabelUrl && !isFeatureExcluded( featureName ) ) {
+			if (
+				feature.linkLabelUrl &&
+				!feature.linkInExclusionNotice &&
+				!isFeatureExcluded( featureName )
+			) {
 				const linkContainer = document.createElement( 'span' );
 				linkContainer.id = `${ featureName }-beta-notice`;
 				makeLink( linkContainer, feature );

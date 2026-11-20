@@ -76,6 +76,8 @@
 	"vector-site-nav-label": "Accessible label for site (main menu) nav landmark",
 	"vector-main-menu-label": "Main menu label",
 	"vector-feature-custom-font-size-exclusion-notice": "Notice when custom font size option is disabled.",
+	"vector-feature-custom-font-size-link-label": "Label for an optional link shown at the end of {{msg-mw|vector-feature-custom-font-size-exclusion-notice}} in the appearance menu, on pages where the text size cannot be changed. The link is only shown if a wiki sets {{msg-mw|vector-feature-custom-font-size-link-url}}.\n{{Identical|More info}}",
+	"vector-feature-custom-font-size-link-url": "A URL to be configured on the site-level for {{msg-mw|vector-feature-custom-font-size-link-label}}. The default \"-\" turns the link off. {{notranslate}}",
 	"vector-feature-limited-width-exclusion-notice": "Notice when limited width option is disabled.",
 	"vector-page-tools-label": "Label for the page tools pinnable dropdown\n{{identical|Tools}}",
 	"vector-page-tools-general-label": "Label for the page tools 'General' menu\n{{identical|General}}",

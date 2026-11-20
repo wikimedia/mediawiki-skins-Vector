@@ -1,12 +1,9 @@
 {
-	"wp25eastereggs-enable": {
-		"options": [ "0", "1" ],
-		"linkLabelMessage": "wp25eastereggs-enable-learn-more-link-label",
-		"linkLabelUrl": "wp25eastereggs-enable-learn-more-link-url",
-		"preferenceKey": "wp25eastereggs-enable"
-	},
 	"vector-feature-custom-font-size": {
 		"options": [ "0", "1", "2" ],
+		"linkLabelMessage": "vector-feature-custom-font-size-link-label",
+		"linkLabelUrl": "vector-feature-custom-font-size-link-url",
+		"linkInExclusionNotice": true,
 		"preferenceKey": "vector-font-size"
 	},
 	"vector-feature-limited-width": {

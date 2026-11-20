@@ -84,7 +84,9 @@ function removeBetaNotice() {
  */
 function alterExclusionMessage() {
 	/** @type {HTMLElement|null} */
-	const noticeContainer = document.querySelector( '#skin-client-prefs-skin-theme .exclusion-notice' );
+	const noticeContainer = document.querySelector(
+		'#skin-client-prefs-skin-theme .mw-list-item .skin-client-pref-exclusion-notice'
+	);
 	// if there's no exclusion notice, nothing we can do
 	if ( !noticeContainer ) {
 		return;

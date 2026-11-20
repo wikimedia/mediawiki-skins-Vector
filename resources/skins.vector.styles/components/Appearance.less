@@ -10,8 +10,10 @@
 	}
 }
 
-.exclusion-notice {
-	color: @color-disabled;
+// Keep an optional link on the same line as the notice text,
+// instead of the flex layout of the menu links.
+.mw-list-item p.skin-client-pref-exclusion-notice a {
+	display: inline;
 }
 
 /* If JS is disabled the menu should not render at all */
@@ -19,7 +21,9 @@
 	display: none;
 }
 
-.skin-client-pref-exclusion-notice {
+// The notice for the whole menu section is hidden by default; the one inside
+// an excluded option's row is always shown.
+.vector-menu-content > .skin-client-pref-exclusion-notice {
 	display: none;
 }
 
