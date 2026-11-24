@@ -42,6 +42,25 @@ class VectorComponentPageToolbar implements VectorComponent {
 	}
 
 	/**
+	 * Removes accesskeys from links in the more menu - this means access keys won't work on
+	 * any browser at lower resolutions but it works around T432368
+	 */
+	private function scrubAttribute( array $links, string $attributeName ): array {
+		$scrubbedLinks = [];
+		foreach ( $links as $link ) {
+			$scrubbedAttributes = [];
+			foreach ( $link['array-attributes'] as $attr ) {
+				if ( $attr['key'] !== $attributeName ) {
+					$scrubbedAttributes[] = $attr;
+				}
+			}
+			$link['array-attributes'] = $scrubbedAttributes;
+			$scrubbedLinks[] = $link;
+		}
+		return $scrubbedLinks;
+	}
+
+	/**
 	 * Creates a duplicate of the views menu that will be injected page tools dropdown
 	 * This menu will only be shown at low resolutions (when the `views` menu is hidden).
 	 *
@@ -52,6 +71,7 @@ class VectorComponentPageToolbar implements VectorComponent {
 		$viewsMoreMenu = $viewsData;
 		foreach ( $viewsMoreMenu[ 'array-items' ] ?? [] as $key => $item ) {
 			$item[ 'id' ] .= '-more';
+			$item['array-links'] = self::scrubAttribute( $item['array-links'], 'accesskey' );
 			$viewsMoreMenu[ 'array-items' ][ $key ] = $item;
 		}
 		return $viewsMoreMenu;

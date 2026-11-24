@@ -261,6 +261,40 @@ class VectorComponentPageToolbarTest extends VectorComponentSnapshotTestCase {
 		$this->assertEquals( $expectedPageTools, $pageTools, $msg );
 	}
 
+	/**
+	 * @covers ::scrubAttribute
+	 */
+	public function testScrubAttribute() {
+		$localizer = $this->createMock( MessageLocalizer::class );
+		$featureManager = $this->createMock( FeatureManager::class );
+		$vectorComponentPageToolbar = new VectorComponentPageToolbar(
+			$localizer,
+			$featureManager,
+			[],
+			[]
+		);
+		$links = [
+			[
+				'array-attributes' => [
+					[ 'key' => 'accesskey', 'value' => 'e' ],
+					[ 'key' => 'href', 'value' => '/wiki/Foo' ],
+				],
+			],
+		];
+		$scrubAttribute = new ReflectionMethod( VectorComponentPageToolbar::class, 'scrubAttribute' );
+		$result = $scrubAttribute->invokeArgs( $vectorComponentPageToolbar, [ $links, 'accesskey' ] );
+		$this->assertSame(
+			[
+				[
+					'array-attributes' => [
+						[ 'key' => 'href', 'value' => '/wiki/Foo' ],
+					],
+				],
+			],
+			$result
+		);
+	}
+
 	public static function provideGetTemplateData() {
 		return [
 			[
