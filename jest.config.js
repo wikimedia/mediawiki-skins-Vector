@@ -59,7 +59,7 @@ module.exports = {
 	testEnvironment: 'jsdom',
 
 	transform: {
-		'^.+\\.mustache?$': 'mustache-jest',
+		'^.+\\.mustache$': '<rootDir>/tests/jest/mustacheTransformer.js',
 		'.*\\.(vue)$': '<rootDir>/node_modules/@vue/vue3-jest'
 	}
 };
