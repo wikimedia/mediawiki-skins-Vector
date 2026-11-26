@@ -23,9 +23,12 @@ const
 
 const belowDesktopMedia = window.matchMedia( '(max-width: 1119px)' );
 
+// TypeScript syntax for tsc. The jsdoc parser cannot read it.
+/* eslint-disable jsdoc/valid-types */
 /**
  * @typedef {ReturnType<import('./tableOfContents.js')>} TableOfContents
  */
+/* eslint-enable jsdoc/valid-types */
 
 /**
  * @callback OnIntersection
