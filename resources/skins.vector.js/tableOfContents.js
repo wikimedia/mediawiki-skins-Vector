@@ -59,6 +59,7 @@ const TOC_CONTENTS_ID = 'mw-panel-toc-list';
  * @property {onToggleClick} [onToggleClick] Called when an arrow is clicked.
  */
 
+/* eslint-disable jsdoc/valid-types */
 /**
  * @typedef {Object} Section
  * @property {number} toclevel
@@ -73,6 +74,7 @@ const TOC_CONTENTS_ID = 'mw-panel-toc-list';
  * @property {Section[]} array-sections
  * @property {string} level
  */
+/* eslint-enable jsdoc/valid-types */
 
 /**
  * @typedef {Object} SectionsListData
