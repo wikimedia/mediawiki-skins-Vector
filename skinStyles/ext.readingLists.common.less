@@ -1,0 +1,27 @@
+@import '../resources/skins.vector.styles/variables.less';
+
+/* ext.readingLists.common */
+
+/* stylelint-disable declaration-no-important */
+.mixin-readinglists-popover-right( @padding ) {
+	right: @padding !important;
+
+	.vector-feature-limited-width-clientpref-1 & {
+		right: ~'max( @{padding}, calc( ( 100% - @{max-width-page-container} ) / 2 + @{padding} ) )' !important;
+	}
+}
+/* stylelint-enable declaration-no-important */
+
+// Align the popover with the end of the header, like notifications.
+// The module's Vue styles load after skin styles, so `.skin-vector-2022` adds specificity.
+.skin-vector-2022 .readinglists-config-popover.cdx-popover:not( .cdx-popover--bottom-sheet ) {
+	.mixin-readinglists-popover-right( @padding-horizontal-page-container );
+
+	@media screen and ( min-width: @min-width-breakpoint-desktop ) {
+		.mixin-readinglists-popover-right( @padding-horizontal-page-container-desktop );
+	}
+
+	@media screen and ( min-width: @min-width-breakpoint-desktop-wide ) {
+		.mixin-readinglists-popover-right( @padding-horizontal-page-container-desktop-wide );
+	}
+}
