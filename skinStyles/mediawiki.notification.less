@@ -21,6 +21,12 @@
 @media screen and ( min-width: @min-width-breakpoint-tablet ) {
 	.mw-notification-area {
 		box-sizing: @box-sizing-base;
+		// Align notifications to the end with flexbox, not auto margins. Core
+		// sets `left` from jQuery `.position()` on a replaced notification,
+		// and `.position()` excludes the margin.
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
 		// Center the notification area with a maximum width.
 		// We can't center .mw-notification-area-overlay as that would break position:fixed.
 		left: @spacing-half;
@@ -39,7 +45,6 @@
 		// the fixed width of notifications here. Matches .mw-notification-area
 		// rule in core.
 		width: 20em;
-		margin-left: auto;
 	}
 }
 
