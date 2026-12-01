@@ -120,7 +120,7 @@ class VectorComponentTableOfContentsTest extends \MediaWikiUnitTestCase {
 				'unpin-aria-label' => 'vector-unpin-element-aria-label',
 				'pin-aria-label' => 'vector-pin-element-aria-label',
 				'label-tag-name' => 'h2',
-				'data-unpinned-container-id' => 'vector-toc-unpinned-container',
+				'data-unpinned-container-id' => 'vector-page-titlebar-toc-unpinned-container',
 				'data-pinned-container-id' => 'vector-toc-pinned-container'
 			]
 		];

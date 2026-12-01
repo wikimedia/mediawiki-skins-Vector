@@ -62,6 +62,13 @@ class VectorComponentTableOfContents implements VectorComponent {
 		$this->tocData[ 'array-sections' ] = $sections;
 
 		$pinnableElement = new VectorComponentPinnableElement( self::ID );
+		// The unpinned TOC lives in the page titlebar (or the sticky header), not in a
+		// "vector-toc-unpinned-container", which does not exist. updateTocLocation() in
+		// setupIntersectionObservers.js switches between the two; start with the default
+		// so that unpinning below the desktop breakpoint on page load finds it (T423202).
+		$pinnableHeader = [
+			'data-unpinned-container-id' => 'vector-page-titlebar-toc-unpinned-container',
+		] + $this->pinnableHeader->getTemplateData();
 
 		return $pinnableElement->getTemplateData() +
 			array_merge( $this->tocData, [
@@ -70,7 +77,7 @@ class VectorComponentTableOfContents implements VectorComponent {
 				$this->tocData[ 'number-section-count'] >= $this->config->get(
 					'VectorTableOfContentsCollapseAtCount'
 				),
-			'data-pinnable-header' => $this->pinnableHeader->getTemplateData(),
+			'data-pinnable-header' => $pinnableHeader,
 		] );
 	}
 }
