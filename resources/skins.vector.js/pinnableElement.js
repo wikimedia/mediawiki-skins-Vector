@@ -267,10 +267,12 @@ function hideVectorColumnsHandler() {
 	const pinnableHeaders = /** @type {NodeListOf<HTMLElement>} */ ( document.querySelectorAll( '.vector-pinnable-header' ) );
 	pinnableHeaders.forEach( ( header ) => {
 		updatePinnableState( header, false, false );
-		// Overriding the pinned state temporarily, so we hide the buttons to prevent users from changing the state
+		// Overriding the pinned state temporarily, so we hide the buttons to prevent users from
+		// changing the state
 		header.classList.add( 'vector-pinnable-header-override' );
 	} );
-	// temporarily unbind the pinnable breakpoint so that none of the header states respond to screen-resizing
+	// temporarily unbind the pinnable breakpoint so that none of the header states respond
+	// to screen-resizing
 	if ( pinnableBreakpoint && breakpointHandler ) {
 		if ( pinnableBreakpoint.removeEventListener ) {
 			pinnableBreakpoint.removeEventListener( 'change', breakpointHandler );

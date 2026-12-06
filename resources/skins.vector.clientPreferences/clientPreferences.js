@@ -244,7 +244,7 @@ function makeLink( linkContainer, feature ) {
 		return;
 	}
 	// A missing or disabled ("-") URL message turns the link off.
-	// eslint-disable-next-line mediawiki/msg-doc
+
 	const urlMsg = mw.message( urlKey );
 	if ( !urlMsg.exists() || urlMsg.plain() === '-' ) {
 		return;
