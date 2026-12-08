@@ -57,6 +57,9 @@ module.exports = {
 	],
 
 	testEnvironment: 'jsdom',
+	testEnvironmentOptions: {
+		customExportConditions: [ 'node', 'node-addons' ]
+	},
 
 	transform: {
 		'^.+\\.mustache$': '<rootDir>/tests/jest/mustacheTransformer.js',

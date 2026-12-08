@@ -2,9 +2,9 @@
 
 exports[`addPortletLinkHandler Adds a span with icon class to menus 1`] = `
 "
-		<ul class=\\"vector-menu\\">
-			<li class=\\"mw-list-item mw-list-item-js\\" id=\\"test-id\\">
-				<a href=\\"#test-href\\">
+		<ul class="vector-menu">
+			<li class="mw-list-item mw-list-item-js" id="test-id">
+				<a href="#test-href">
 					<span>
 						test link content
 					</span>
@@ -15,9 +15,9 @@ exports[`addPortletLinkHandler Adds a span with icon class to menus 1`] = `
 
 exports[`addPortletLinkHandler Does not add an icon when noicon class is present 1`] = `
 "
-		<ul class=\\"vector-menu\\">
-			<li class=\\"mw-list-item mw-list-item-js\\" id=\\"test-id\\">
-				<a href=\\"#test-href\\">
+		<ul class="vector-menu">
+			<li class="mw-list-item mw-list-item-js" id="test-id">
+				<a href="#test-href">
 					<span>
 						test link content
 					</span>

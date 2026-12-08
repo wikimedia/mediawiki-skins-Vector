@@ -9,12 +9,19 @@
 		"no-descending-specificity": null,
 		"selector-class-pattern": null,
 		"selector-max-id": null,
-		"selector-max-specificity": "1,4,2"
+		"selector-max-specificity": "1,4,2",
+		"declaration-property-value-keyword-no-deprecated": null,
+		"nesting-selector-no-missing-scoping-root": null,
+		"wikimedia/selector-class-prefix": null
 	},
-	"overrides": [ {
-		"files": [ "resources/skins.vector.styles/links.less" ],
-		"rules": {
-			"selector-max-specificity": "0,0,1"
+	"overrides": [
+		{
+			"files": [
+				"resources/skins.vector.styles/links.less"
+			],
+			"rules": {
+				"selector-max-specificity": "0,0,1"
+			}
 		}
-	} ]
+	]
 }
