@@ -13,8 +13,7 @@ const
 	USER_LINKS_DROPDOWN_ID = 'vector-user-links-dropdown',
 	ULS_STICKY_CLASS = 'uls-dialog-sticky',
 	ULS_HIDE_CLASS = 'uls-dialog-sticky-hide',
-	SEARCH_TOGGLE_SELECTOR = '.vector-sticky-header-search-toggle',
-	STICKY_HEADER_EXPERIMENT_NAME = 'vector.sticky_header';
+	SEARCH_TOGGLE_SELECTOR = '.vector-sticky-header-search-toggle';
 
 /**
  * Copies attribute from an element to another.
@@ -493,8 +492,7 @@ function makeStickyHeaderFunctional(
 	const ceEdit = getAnchorElement( document, '#ca-edit a' );
 	const protectedEdit = getAnchorElement( document, '#ca-viewsource a' );
 	const isProtected = !!protectedEdit;
-	// For sticky header edit A/B test, conditionally remove the edit icon by setting null.
-	// Otherwise, use either protected, ve, or source edit (in that order).
+	// Use either protected, ve, or source edit (in that order).
 	const primaryEdit = protectedEdit || veEdit || ceEdit;
 	const secondaryEdit = veEdit ? ceEdit : null;
 	const disableStickyHeader = () => {
@@ -610,6 +608,5 @@ module.exports = {
 	initStickyHeader,
 	STICKY_HEADER_ID,
 	FIRST_HEADING_ID,
-	USER_LINKS_DROPDOWN_ID,
-	STICKY_HEADER_EXPERIMENT_NAME
+	USER_LINKS_DROPDOWN_ID
 };
