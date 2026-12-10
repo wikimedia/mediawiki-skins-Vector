@@ -1,0 +1,126 @@
+# Map author and committer names and email addresses to canonical real names
+# and email addresses.
+#
+# Two types of entries are useful here. The first sets a canonical author
+# name for a given email address:
+#
+#   Canonical Author Name <author email>
+#
+# The second allows collecting alternate email addresses into a single
+# canonical author name and email address:
+#
+#   Canonical Author Name <author email> <alternate email>
+#
+# Mappings are only needed for authors who have used multiple author names
+# and/or author emails for revisions over time. Author names beginning with
+# "[BOT]" will be omitted from the CREDITS file.
+#
+# See also: https://git-scm.com/docs/git-shortlog#_mapping_authors
+#
+[BOT] jenkins-bot <jenkins-bot@gerrit.wikimedia.org>
+[BOT] libraryupgrader <tools.libraryupgrader@tools.wmflabs.org>
+[BOT] Translation updater bot <l10n-bot@translatewiki.net>
+Abijeet Patro <abijeetpatro@gmail.com>
+Alangi Derick <alangiderick@gmail.com>
+Amir Sarabadani <ladsgroup@gmail.com> <Ladsgroup@gmail.com>
+Ammar Abdulhamid <ammarpad@yahoo.com>
+Antoine Musso <hashar@free.fr>
+Arlo Breault <arlolra@gmail.com>
+Arlo Breault <arlolra@gmail.com> <abreault@wikimedia.org>
+Bartosz Dziewoński <dziewonski@fastmail.fm>
+Bartosz Dziewoński <dziewonski@fastmail.fm> <matma.rex@gmail.com>
+Bernard Wang <bwang@wikimedia.org>
+Brandon Fowler <brandfowl@gmail.com>
+C. Scott Ananian <cscott@cscott.net>
+DannyS712 <dannys712.wiki@gmail.com>
+DannyS712 <dannys712.wiki@gmail.com> <DannyS712.enwiki@gmail.com>
+Derk-Jan Hartman <hartman.wiki@gmail.com>
+Doğu Abaris <abaris@null.net> <ydogu@wikimedia.org.tr>
+Dreamy Jazz <dreamyjazzwikipedia@gmail.com>
+Dylan F <dylssswp@gmail.com>
+Ebrahim Byagowi <ebrahim@gnu.org>
+Ed Sanders <esanders@wikimedia.org>
+Eric Gardner <egardner@wikimedia.org> <gardner.ec@gmail.com>
+Erwin Dokter <erwin@darcoury.nl>
+Florian Schmidt <florian.schmidt.welzow@t-online.de>
+Florian Schmidt <florian.schmidt.welzow@t-online.de> <florian.schmidt.stargatewissen@gmail.com>
+fomafix <fomafix@googlemail.com>
+Func <Funcer@outlook.com>
+Gergő Tisza <gtisza@wikimedia.org> <tgr.huwiki@gmail.com>
+Gilles Dubuc <gdubuc@wikimedia.org>
+Gilles Dubuc <gdubuc@wikimedia.org> <gilles@wikimedia.org>
+HakanIST <ozdemir@gmail.com>
+HMonroy <hmonroy@wikimedia.org>
+isarra <s@zaori.org> <zhorishna@gmail.com>
+Jack Phoenix <jack@countervandalism.net>
+Jack Phoenix <jack@countervandalism.net> <ashley@uncyclomedia.co>
+Jackmcbarn <jackmcbarn@gmail.com>
+James D. Forrester <jforrester@wikimedia.org>
+Jan Drewniak <jdrewniak@wikimedia.org>
+Jan Drewniak <jdrewniak@wikimedia.org> <jan.drewniak@gmail.com>
+Jon Harald Søby <jhsoby@gmail.com>
+Jon Robson <jrobson@wikimedia.org>
+Jon Robson <jrobson@wikimedia.org> <jdlrobson@gmail.com>
+Katie Filbert <aude.wiki@gmail.com>
+Kosta Harlan <kharlan@wikimedia.org>
+Kunal Mehta <legoktm@debian.org> <legoktm.wikipedia@gmail.com>
+Kunal Mehta <legoktm@debian.org> <legoktm@gmail.com>
+Kunal Mehta <legoktm@debian.org> <legoktm@member.fsf.org>
+Lauralyn Watson <lwatson@wikimedia.org>
+Lectrician1 <jayandseth@gmail.com>
+Lucas Werkmeister <lucas.werkmeister@wikimedia.de>
+m4tx <m4tx@m4tx.pl>
+Marcin Cieślak <saper@saper.info>
+Marcin Szwarc <mszwarc@wikimedia.org>
+Marcin Szwarc <mszwarc@wikimedia.org> <marcinszwarc@hotmail.com>
+Martin Urbanec <martin.urbanec@wikimedia.cz>
+Max Semenik <maxsem.wiki@gmail.com>
+Meno25 <meno25mail@gmail.com>
+Michael Große <mgrosse@wikimedia.org>
+Michael Große <mgrosse@wikimedia.org> <michael.grosse@wikimedia.de>
+Moh'd Khier Abualruz <mkh.ruzz@live.com>
+Moh'd Khier Abualruz <mkh.ruzz@live.com> <mabualruz@wikimedia.org>
+Moriel Schottlender <mschottlender@wikimedia.org> <moriel@gmail.com>
+Mukunda Modell <mmodell@wikimedia.org>
+MZMcBride <g@mzmcbride.com>
+Neriah <neriah.wiki@gmail.com>
+Nicholas Ray <nray@wikimedia.org>
+Novem Linguae <novemlinguae@gmail.com> <NovemLinguae@gmail.com>
+Ori Livneh <ori@wikimedia.org>
+paladox <thomasmulhall410@yahoo.com>
+Petar Petković <ppetkovic@wikimedia.org>
+Piotr Miazga <piotr@polishdeveloper.pl>
+Piotr Miazga <piotr@polishdeveloper.pl> <pmiazga@wikimedia.org>
+pppery <mapreader@olum.org>
+Raimond Spekking <raimond.spekking@gmail.com>
+Ricordisamoa <ricordisamoa@openmailbox.org>
+Roan Kattouw <roan.kattouw@gmail.com>
+Roan Kattouw <roan.kattouw@gmail.com> <roan@wikimedia.org>
+Rob Moen <rmoen@mediawiki.org> <rmoen@wikimedia.org>
+Ryan Kaldari <rkaldari@wikimedia.org>
+Sam Reed <reedy@wikimedia.org>
+Sam Reed <reedy@wikimedia.org> <sam@reedyboy.net>
+Sam Wilson <sam@samwilson.id.au>
+Sam Smith <phuedx@wikimedia.org>
+Sam Smith <phuedx@wikimedia.org> <samuel.david.smith@gmail.com>
+Sammy Fox <sam@theresnotime.co.uk>
+Santhosh Thottingal <santhosh.thottingal@gmail.com>
+Siebrand Mazeland <s.mazeland@xs4all.nl> <siebrand@kitano.nl>
+Simone Cuomo <simone@thisdot.co>
+sjoerddebruin <sjoerddebruin@me.com>
+Smriti Singh <smritis.31095@gmail.com>
+SomeRandomDeveloper <git@srd.dev>
+SomeRandomDeveloper <git@srd.dev> <thisisnotmyname275@gmail.com>
+Steph Toyofuku <stoyofuku@wikimedia.org>
+Stephan Gambke <s7eph4n@gmail.com>
+Taavi Väänänen <hi@taavi.wtf>
+Taavi Väänänen <hi@taavi.wtf> <hi@tassu.me>
+Thiemo Kreuz <thiemo.kreuz@wikimedia.de>
+Thiemo Kreuz <thiemo.kreuz@wikimedia.de> <thiemo.maettig@wikimedia.de>
+This, that and the other <at.light@live.com.au>
+Thomas Chin <tchin@wikimedia.org>
+Tim Starling <tstarling@wikimedia.org>
+Timo Tijhof <krinkle@fastmail.com>
+Timo Tijhof <krinkle@fastmail.com> <krinklemail@gmail.com>
+Umherirrender <umherirrender_de.wp@web.de>
+Volker E. <volker.e@wikimedia.org>
