@@ -4,9 +4,9 @@
 	qnd tagline, which is only rendered on article page.
 }}
 <div class="vector-body-before-content">
-	{{#has-buttons-in-content-top}}
+	{{#has-indicators-before-content}}
 		{{>Indicators}}
-	{{/has-buttons-in-content-top}}
+	{{/has-indicators-before-content}}
 
 	{{#is-article}}<div id="siteSub" class="noprint">{{msg-tagline}}</div>{{/is-article}}
 	{{! the #contentSub element is currently used by editors, do not hide or remove it

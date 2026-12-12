@@ -140,6 +140,32 @@ class SkinVectorTest extends MediaWikiIntegrationTestCase {
 		);
 	}
 
+	public static function provideIndicatorsBeforeContent() {
+		return [
+			'special page' => [ NS_SPECIAL, 'Version', false ],
+			'article' => [ NS_MAIN, 'SkinVector', true ],
+		];
+	}
+
+	/**
+	 * @covers \MediaWiki\Skins\Vector\SkinVector22::getTemplateData
+	 * @dataProvider provideIndicatorsBeforeContent
+	 */
+	public function testIndicatorsBeforeContent( $namespace, $text, $expected ) {
+		$this->setService( 'LinkCache', $this->createMock( LinkCache::class ) );
+		$context = new RequestContext();
+		$context->setTitle( Title::makeTitle( $namespace, $text ) );
+		$context->setAuthority( $this->mockAnonNullAuthority() );
+		$context->setActionName( 'view' );
+		// Special pages only get the language button when languages are added.
+		$context->getOutput()->addLanguageLinks( [ 'fr:Test' ] );
+		$skin = $this->getServiceContainer()->getSkinFactory()->makeSkin( 'vector-2022' );
+		$skin->setContext( $context );
+
+		$data = TestingAccessWrapper::newFromObject( $skin )->getTemplateData();
+		$this->assertSame( $expected, $data['has-indicators-before-content'] );
+	}
+
 	/**
 	 * @covers \MediaWiki\Skins\Vector\SkinVectorLegacy::runOnSkinTemplateNavigationHooks
 	 */

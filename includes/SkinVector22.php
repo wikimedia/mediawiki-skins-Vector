@@ -464,9 +464,13 @@ class SkinVector22 extends SkinMustache {
 			$parentData['data-portlets']['data-footer-icons']['class'] .= ' noprint';
 		}
 
+		$title = $this->getTitle();
+		$hasButtonsInContentTop = $this->isLanguagesInContentAt( 'top' ) || $hasAddTopicButton;
 		return array_merge( $parentData, [
 			'is-language-in-content' => $this->isLanguagesInContent(),
-			'has-buttons-in-content-top' => $this->isLanguagesInContentAt( 'top' ) || $hasAddTopicButton,
+			'has-buttons-in-content-top' => $hasButtonsInContentTop,
+			// On special pages, indicators stay in the title bar beside the language button.
+			'has-indicators-before-content' => $hasButtonsInContentTop && !( $title && $title->isSpecialPage() ),
 			'is-language-in-content-bottom' => $this->isLanguagesInContentAt( 'bottom' ),
 			// Cast empty string to null
 			'html-subtitle' => $parentData['html-subtitle'] === '' ? null : $parentData['html-subtitle'],
