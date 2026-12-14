@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Diamantino Soares",
 			"MF-Warburg",
 			"Robertsky"
 		]
@@ -20,7 +21,7 @@
 	"vector-jumptosearch": "Bá peskiza",
 	"vector-jumptocontent": "Bá konteúdu",
 	"vector-more-actions": "Liután",
-	"vector-page-tools-actions-label": "Aksaun sira",
+	"vector-page-tools-actions-label": "Asaun sira",
 	"vector-unpin-element-label": "subar",
 	"vector-2022-prefs-talkpage": "[https://www.mediawiki.org/wiki/Talk:Reading/Web/Desktop_Improvements Discussion]"
 }

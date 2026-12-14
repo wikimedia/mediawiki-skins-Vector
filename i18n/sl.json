@@ -86,6 +86,6 @@
 	"vector-night-mode-issue-reporting-link-label": "Sporočite težavo s temnim načinom",
 	"vector-night-mode-issue-reporting-link-notification": "Poročilo prejeto!",
 	"vector-night-mode-issue-reporting-preload-title": "Napaka temnega načina $1",
-	"vector-night-mode-issue-reporting-preload-content": "<!--\nNavodila\nProsimo, opišite, kako temne barve otežujejo branje Wikipedije.\nNavedite razdelek članka, v katerem ste ugotovili težavo.\n--> \n'''Opis težave'''",
+	"vector-night-mode-issue-reporting-preload-content": "<!--\nNavodila\nProsimo, opišite, kako temne barve otežujejo branje vsebine.\nNavedite razdelek članka, v katerem ste ugotovili težavo.\n--> \n'''Opis težave'''",
 	"vector-night-mode-beta-tag": "(beta)"
 }
