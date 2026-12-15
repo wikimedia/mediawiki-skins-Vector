@@ -95,6 +95,6 @@
 	"vector-night-mode-issue-reporting-link-label": "Segnala un problema con la modalità scura",
 	"vector-night-mode-issue-reporting-link-notification": "Segnalazione ricevuta!",
 	"vector-night-mode-issue-reporting-preload-title": "Errore modalità scura in $1",
-	"vector-night-mode-issue-reporting-preload-content": "<!--\nIstruzioni\nDescrivi come i colori della modalità scura rendono Wikipedia difficile da leggere.\nRicorda di indicare la sezione della pagina dove hai riscontrato il problema.\n-->\n'''Descrizione del problema'''",
+	"vector-night-mode-issue-reporting-preload-content": "<!--\nIstruzioni\nDescrivi come i colori della modalità scura rendono il contenuto difficile da leggere.\nRicorda di indicare la sezione della pagina dove hai riscontrato il problema.\n-->\n'''Descrizione del problema'''",
 	"vector-night-mode-beta-tag": "(beta)"
 }
