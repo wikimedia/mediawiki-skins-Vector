@@ -5,9 +5,12 @@
 			"Tauqeerkhansurani"
 		]
 	},
+	"skinname-vector": "ویکٹر لیگیسی (2010)",
 	"vector-skin-desc": "2 Vector سکنز ݙیندے:\n* 2011 - تازہ شکل تے ٻہوں ساریاں استعمال پذیری بہتریاں نال MonoBook دا جدید نسخہ۔\n* 2022 - WMF [https://www.mediawiki.org/wiki/Desktop_Improvements ڈیسک ٹاپ بہتریاں] منصوبے دے حصے دے طور تے بݨایا ڳیا Vector۔",
 	"prefs-vector-enable-vector-1-label": "پُراݨا Vector استعمال کرو",
 	"prefs-vector-enable-vector-1-help": "اڳلے کجھ سالاں اچ، اساں ہولے ہولے Vector سکن کوں تازہ کریسوں۔ Legacy Vector تُہاکوں Vector دا پراݨا ورژن (دسمبر 2019 دے مطابق) ݙیکھݨ ݙیسی۔ تازہ کاریاں بارے ودھیک ڄاݨݨ واسطے، ساݙے [https://www.mediawiki.org/wiki/Reading/Web/Desktop_Improvements منصوبہ ورقے] تے ونڄو۔",
+	"vector.css": "/* اتھاں آلی ساری CSS Vector سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"vector.js": "/* اتھاں آلی ساری جاوا اسکرپٹ Vector سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
 	"vector-action-toggle-sidebar": "سائیڈبار آن/آف کرو",
 	"vector-languages": "زباناں",
 	"vector-language-button-aria-label": "ٻئی زبان وچ مضمون تے ونڄو۔ {{PLURAL:$1|$1 زبان|$1 زباناں}} وچ دستیاب",

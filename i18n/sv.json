@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Abbedabb",
 			"JohanahoJ",
 			"Kakan spelar",
 			"Larske",
@@ -70,7 +71,7 @@
 	"vector-toc-collapsible-button-label": "Växla innehållsförteckningen",
 	"vector-site-nav-label": "Webbplats",
 	"vector-main-menu-label": "Huvudmeny",
-	"vector-feature-custom-font-size-exclusion-notice": "Den här sidan bör alltid använda liten teckenstorlek",
+	"vector-feature-custom-font-size-exclusion-notice": "Den här sidan använder alltid liten teckenstorlek.",
 	"vector-feature-limited-width-exclusion-notice": "Innehållet är så brett som möjligt för ditt webbläsarfönster.",
 	"vector-page-tools-label": "Verktyg",
 	"vector-page-tools-general-label": "Allmänt",
