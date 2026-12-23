@@ -84,6 +84,7 @@
 	"vector-site-nav-label": "站台",
 	"vector-main-menu-label": "主選單",
 	"vector-feature-custom-font-size-exclusion-notice": "此頁面始終使用小字型。",
+	"vector-feature-custom-font-size-link-label": "更多資訊",
 	"vector-feature-limited-width-exclusion-notice": "內容已盡可能延展寬度以適應您的瀏覽器視窗。",
 	"vector-page-tools-label": "工具",
 	"vector-page-tools-general-label": "一般",
@@ -105,7 +106,7 @@
 	"vector-night-mode-issue-reporting-link-label": "回報深色模式問題",
 	"vector-night-mode-issue-reporting-link-notification": "已收到回報！",
 	"vector-night-mode-issue-reporting-preload-title": "「$1」深色模式錯誤",
-	"vector-night-mode-issue-reporting-preload-content": "<!--\n說明\n請描述深色模式的顏色如何使維基百科難以閱讀。\n請附上您發現問題的條目部分。\n-->\n'''問題描述'''",
+	"vector-night-mode-issue-reporting-preload-content": "<!--\n說明\n請描述深色模式的顏色如何造成內容難以閱讀。\n請附上您發現問題的條目的章節。\n-->\n'''問題描述'''",
 	"vector-night-mode-beta-tag": "（測試）",
 	"vector-pin-element-aria-label": "將$1移至側邊欄",
 	"vector-unpin-element-aria-label": "隱藏$1"
