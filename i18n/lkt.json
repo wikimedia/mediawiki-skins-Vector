@@ -6,7 +6,9 @@
 			"Tuwewanzi"
 		]
 	},
+	"vector-skin-desc": "Vector wahá num hée:\n* 2011 - Modern MonoBook Modern kiŋ - wóawaŋyaŋke théča kičhí wóyuwašte óta.\n* 2022 - WMF [https://www.mediawiki.org/wiki/Desktop_Improvements Desktop Improvements] wičhoȟ’aŋ ogna Vector kiŋ káǧapi.",
 	"prefs-vector-enable-vector-1-label": "Legacy Vector uŋ {{GENDER:|wo|we|wo/we}}",
+	"prefs-vector-enable-vector-1-help": "Tȟokátakiya (ómakȟa tóna)  Vector wahá kiŋ yuthéčapi kte. Legacy Vector ogna, Vector kaŋ kiŋ waŋláka oyákihi (Tȟahékapšuŋ Wí 2019 he eháŋ). Wóyutȟeča kiŋ uŋspénič’iya yačhíŋ eháŋtaŋš, [https://www.mediawiki.org/wiki/Reading/Web/Desktop_Improvements wičhoȟ’aŋ oyúblaye kiŋ] yawá {{GENDER:|yo|ye|yo/ye}}.",
 	"vector-languages": "Iyápi",
 	"vector-language-button-label": "{{PLURAL:$1|$1 iyápi}}",
 	"vector-no-language-button-label": "Iyápi sáƞpȟa",
