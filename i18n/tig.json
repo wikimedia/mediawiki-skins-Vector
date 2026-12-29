@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Bbeshir",
+			"Hdad Tigre",
 			"IdrisSeid",
 			"Kassala",
 			"Osman Omera"
@@ -45,7 +46,7 @@
 	"vector-toc-beginning": "ሰልፍ",
 	"vector-main-menu-tooltip": "አግዳ መሐበሪ",
 	"vector-main-menu-label": "አግዳ መሐበሪ",
-	"vector-feature-custom-font-size-exclusion-notice": "እሊ ገጽ ክልዶል ንኡሽ ከጥ ልትነፈዕ",
+	"vector-feature-custom-font-size-exclusion-notice": "እሊ ገጽ ክልዶል ሐጅም ከጥ ንኡሽ ልትነፈዕ",
 	"vector-page-tools-label": "መሻቀዪ",
 	"vector-page-tools-general-label": "ዕሙማይ",
 	"vector-page-tools-actions-label": "ኣፍዓል",
